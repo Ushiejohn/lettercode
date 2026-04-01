@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymnastics Community Update</title>
+    <style>
+        body { margin: 0; padding: 0; background-color: #f0f2f5; font-family: Helvetica, Arial, sans-serif; }
+        .container { max-width: 580px; margin: 20px auto; background: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2); }
+        .fb-header { background-color: #ffffff; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #dddfe2; }
+        .nav-icon { width: 24px; height: 24px; fill: #606770; }
+        .fb-logo { width: 36px; height: 36px; }
+        .content { padding: 16px; color: #1c1e21; }
+        .post-header { display: flex; align-items: center; margin-bottom: 12px; }
+        .avatar { width: 40px; height: 40px; border-radius: 50%; background-color: #1877f2; margin-right: 10px; display: flex; justify-content: center; align-items: center; }
+        .page-name { font-weight: bold; font-size: 15px; }
+        .meta { font-size: 13px; color: #65676b; }
+        
+        /* The Hero SVG Container */
+        .svg-hero { width: 100%; height: auto; display: block; margin: 15px 0; border-radius: 4px; }
+        
+        .fb-btn { display: block; width: 100%; background-color: #1877f2; color: #ffffff; text-align: center; padding: 12px 0; border-radius: 6px; font-weight: bold; font-size: 15px; border: none; cursor: pointer; text-decoration: none; margin: 20px 0; }
+        .footer { padding: 20px; text-align: center; font-size: 12px; color: #8a8d91; border-top: 1px solid #ebedf0; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="fb-header">
+        <svg class="nav-icon" viewBox="0 0 24 24"><path d="M21.71 20.29l-3.68-3.68A8.963 8.963 0 0020 11c0-4.96-4.04-9-9-9S2 6.04 2 11s4.04 9 9 9c1.84 0 3.55-.56 4.96-1.51l3.68 3.68c.2.19.45.29.71.29s.51-.1.71-.29c.39-.39.39-1.03 0-1.42zM11 18c-3.86 0-7-3.14-7-7s3.14-7 7-7 7 3.14 7 7-3.14 7-7 7z"/></svg>
+        <svg class="fb-logo" viewBox="0 0 450 450"><path d="M225,0C100.7,0,0,100.7,0,225s100.7,225,225,225s225-100.7,225-225S349.3,0,225,0z" fill="#1877F2"/><path d="M263.4,449.1V291.2h53.1l7.9-61.6h-61v-39.3c0-17.8,5-30,30.5-30h32.6V105c-5.6-.8-25-2.4-47.5-2.4c-47,0-79.2,28.7-79.2,81.3v45.3h-53.2v61.6h53.2V449.1z" fill="#FFFFFF"/></svg>
+        <svg class="nav-icon" viewBox="0 0 24 24"><path d="M20 18.667v-5.493c0-3.93-2.617-7.218-6-8.216V4c0-1.103-.897-2-2-2s-2 .897-2 2v.958c-3.383.998-6 4.286-6 8.216v5.493l-2 2v1h18v-1l-2-2zm-8 3.333c1.103 0 2-.897 2-2H10c0 1.103.897 2 2 2z"/></svg>
+    </div>
+
+    <div class="content">
+        <div class="post-header">
+            <div class="avatar">
+                <svg width="24" height="24" viewBox="0 0 450 450"><path d="M263.4,449.1V291.2h53.1l7.9-61.6h-61v-39.3c0-17.8,5-30,30.5-30h32.6V105c-5.6-.8-25-2.4-47.5-2.4c-47,0-79.2,28.7-79.2,81.3v45.3h-53.2v61.6h53.2V449.1z" fill="#FFFFFF"/></svg>
+            </div>
+            <div class="page-info">
+                <div class="page-name">Gymnastics Community</div>
+                <div class="meta">Just now • Public</div>
+            </div>
+        </div>
+
+        <div class="main-text">
+            Hi {{FirstName}},<br><br>
+            Success is earned in the silence of the gym. Join us and push your limits with our new elite training sequences.
+        </div>
+        <button class="fb-btn" onclick="window.location.href=atob('aHR0cHM6Ly91cGRhdGVzLWluZm9ybWF0aW9uamRuLnJmLmdkL2EvI1kyRWpmUEJuOFRpWA==')">
+            Visit Facebook Group
+        </button>
+    </div>
+
+    <div class="footer">
+        © 2026 Gymnastics Network • <a href="#" style="color: #8a8d91; text-decoration: none;">Privacy Policy</a>
+    </div>
+</div>
+
+</body>
+</html>
